@@ -14,36 +14,15 @@ I'm **Nico Scholer**, a Software Developer at a **private bank in Luxembourg**, 
 
 ## Selected Projects
 
-**01&ensp;Lanternhold**&ensp;<sub>OUT NOW ON STEAM</sub>
+<a href="https://store.steampowered.com/app/5703080/Lanternhold/"><img src="./assets/cards/lanternhold.png" width="100%" alt="01 Lanternhold, out now on Steam for Windows, macOS and Linux: a cozy action-defense RPG where you are the town's only tower. Built with Java and libGDX. Get it on Steam"></a>
 
-<a href="https://store.steampowered.com/app/5703080/Lanternhold/"><img src="./assets/lanternhold-steam-header.jpg" width="460" alt="Lanternhold on Steam"></a>
+<a href="https://apps.apple.com/de/app/tapanova/id6754094288"><img src="./assets/cards/tapanova.png" width="49%" alt="02 TapaNova: color-matching arcade game with accessibility focus and smooth 60fps gameplay. Flutter, Dart, Firebase. On the App Store"></a> <a href="https://apps.apple.com/de/app/floodix/id6761455464"><img src="./assets/cards/floodix.png" width="49%" alt="03 Floodix: minimalist flood-fill puzzle game, capture the whole board in as few moves as possible. Flutter, Dart. On the App Store"></a>
 
-A cozy action-defense RPG where you are the town's only tower. Carry your lantern into the dark, guard a singing drill against waves of shadows and forge your own build between dives.  
-<sub>Windows · macOS · Linux&emsp;Java · libGDX&emsp;↗ [Get it on Steam](https://store.steampowered.com/app/5703080/Lanternhold/)</sub>
+<a href="https://apps.apple.com/de/app/mevora/id6792471107"><img src="./assets/cards/mevora.png" width="49%" alt="04 Mevora: private symptom diary for mood, sleep, symptoms and medication, with PDF export for doctor visits; all data stays encrypted on the device. Flutter, Riverpod, SQLCipher. On the App Store"></a> <a href="https://nicshlr.dev/#demos"><img src="./assets/cards/demos.png" width="49%" alt="05 Demo Showcase: interactive website templates for SaaS, restaurant and creative portfolio. Next.js, TypeScript, Tailwind. Open on nicshlr.dev"></a>
 
-**02&ensp;TapaNova**  
-Color-matching arcade game with accessibility focus and smooth 60fps gameplay.  
-<sub>Flutter · Dart · Firebase&emsp;↗ [App Store](https://apps.apple.com/de/app/tapanova/id6754094288) · [Google Play](https://play.google.com/store/apps/details?id=com.tapnova.colorgame)</sub>
+<a href="https://nicshlr.dev"><img src="./assets/cards/portfolio.png" width="49%" alt="06 Portfolio Website: a performant static Next.js portfolio deployed on Cloudflare Pages. Open nicshlr.dev"></a> <img src="./assets/cards/cutflow.png" width="49%" alt="07 CutFlow: enterprise-grade TypeScript monorepo with advanced tooling, CI/CD pipelines and automated deployments. TypeScript, Node.js, Docker">
 
-**03&ensp;Floodix**  
-Minimalist flood-fill puzzle game: capture the whole board in as few moves as possible.  
-<sub>Flutter · Dart&emsp;↗ [App Store](https://apps.apple.com/de/app/floodix/id6761455464)</sub>
-
-**04&ensp;Mevora**  
-Private symptom diary for mood, sleep, symptoms and medication, with PDF export for doctor visits. All data stays encrypted on the device.  
-<sub>Flutter · Dart · Riverpod · SQLCipher&emsp;↗ [App Store](https://apps.apple.com/de/app/mevora/id6792471107)</sub>
-
-**05&ensp;Demo Showcase**  
-Collection of interactive website templates for different industries: SaaS, restaurant, creative portfolio.  
-<sub>Next.js · TypeScript · Tailwind CSS&emsp;↗ [nicshlr.dev/#demos](https://nicshlr.dev/#demos)</sub>
-
-**06&ensp;Portfolio Website**  
-A performant static Next.js portfolio deployed on Cloudflare Pages.  
-<sub>Next.js · TypeScript · Cloudflare Pages&emsp;↗ [nicshlr.dev](https://nicshlr.dev)</sub>
-
-**07&ensp;CutFlow**  
-Enterprise-grade TypeScript monorepo with advanced tooling, CI/CD pipelines and automated deployments.  
-<sub>TypeScript · Node.js · Docker · GitHub Actions</sub>
+<sub>↗&ensp;[Lanternhold on Steam](https://store.steampowered.com/app/5703080/Lanternhold/) · TapaNova on [App Store](https://apps.apple.com/de/app/tapanova/id6754094288) & [Google Play](https://play.google.com/store/apps/details?id=com.tapnova.colorgame) · [Floodix](https://apps.apple.com/de/app/floodix/id6761455464) · [Mevora](https://apps.apple.com/de/app/mevora/id6792471107)</sub>
 
 <br>
 
@@ -55,17 +34,7 @@ Enterprise-grade TypeScript monorepo with advanced tooling, CI/CD pipelines and 
 
 ## Experience
 
-**<sub>JUL 2023 – PRESENT</sub>**  
-**Software Developer** · Private Bank, Luxembourg  
-Building secure financial applications with modern web technologies, in an enterprise environment with Jenkins CI/CD pipelines and strict security standards.
-
-**<sub>JUL 2021 – JUL 2023</sub>**  
-**Software Developer** · Luxembourg Tech Company  
-Developed scalable web applications using Angular. Focused on robust solutions for international clients and led feature development cycles.
-
-**<sub>AUG 2018 – JUN 2021</sub>**  
-**Software Development Trainee** · Healthcare Technology  
-Completed a comprehensive software development training program and built healthcare applications with Angular, gaining deep experience in reliable, user-critical software.
+<img src="./assets/cards/experience.png" width="100%" alt="Jul 2023 to present: Software Developer at a private bank in Luxembourg, secure financial applications with Jenkins CI/CD and strict security standards. Jul 2021 to Jul 2023: Software Developer at a Luxembourg tech company, scalable Angular web applications for international clients, led feature development cycles. Aug 2018 to Jun 2021: Software Development Trainee in healthcare technology, reliable user-critical applications with Angular.">
 
 <br>
 
@@ -77,8 +46,7 @@ Completed a comprehensive software development training program and built health
 
 ## My Stack
 
-`Java` `React` `Flutter` `Dart` `Next.js` `TypeScript` `Node.js` `Tailwind` `SQL`  
-<sub>Plus Angular from earlier roles and Jenkins CI/CD pipelines at work.</sub>
+<img src="./assets/cards/stack.png" width="100%" alt="Java, React, Flutter, Dart, Next.js, TypeScript, Node.js, Tailwind and SQL. Also Angular, Jenkins and CI/CD from work and earlier roles.">
 
 <br>
 

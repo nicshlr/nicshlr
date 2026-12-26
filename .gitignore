@@ -8,3 +8,6 @@
 *.jks
 *.keystore
 .dev.vars
+
+# IDE
+.idea/

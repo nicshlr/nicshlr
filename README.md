@@ -1,88 +1,97 @@
-<h1 align="center">Hi, I'm Nico Scholer 👋</h1>
-<h3 align="center">Full-Stack Developer · Fintech · Musician</h3>
+<a href="https://nicshlr.dev"><img src="./assets/header.svg" width="100%" alt="nicshlr. Nico Scholer, full-stack developer: a creative developer with 7+ years of experience building high-performance web and mobile applications. Visit nicshlr.dev"></a>
 
-<p align="center">
-  <a href="https://nicshlr.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=460&lines=Frontend+Developer;Full-Stack+Developer;UI%2FUX+Enthusiast;Problem+Solver" alt="What I do" />
-  </a>
-</p>
+<br>
 
-<p align="center">
-  Creative developer with <b>7+ years</b> of experience building secure, high-performance web &amp; mobile applications.<br/>
-  🏦 Building secure banking software in Luxembourg &nbsp;·&nbsp; 🇩🇪 Based in Germany &nbsp;·&nbsp; 🥁 Drummer for 17+ years
-</p>
+I'm **Nico Scholer**, a Software Developer at a **private bank in Luxembourg**, where I build secure, regulation-compliant financial applications with React, Next.js and Flutter. My journey began in **healthcare technology**, where I learned the importance of building reliable, user-centric applications. Outside of work I ship my own apps and games with an accessibility-first approach. Based in Germany, and behind the drums for 17+ years.
 
-<p align="center">
-  <a href="https://nicshlr.dev"><img src="https://img.shields.io/badge/Portfolio-nicshlr.dev-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nico-scholer-61937823a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/nicshlr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:hi@nicshlr.dev"><img src="https://img.shields.io/badge/Email-hi@nicshlr.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nicshlr&label=Profile%20views&color=6366F1&style=flat" alt="Profile views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kicker-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kicker-projects-light.svg">
+  <img src="./assets/kicker-projects-light.svg" width="360" height="24" alt="What I've built">
+</picture>
 
----
+## Selected Projects
 
-## 🧑‍💻 About Me
+**01&ensp;Lanternhold**&ensp;<sub>OUT NOW ON STEAM</sub>
 
-- 🏦 **Software Developer at a private bank in Luxembourg**, building secure, regulation-compliant financial applications.
-- 🌱 My journey started in **healthcare technology** — where reliable, user-critical software is everything.
-- ⚡ I care about **clean, maintainable code**, performance, and an **accessibility-first** mindset.
-- 📱 Outside of work I ship indie **Flutter** apps — like **TapaNova** and **Floodix**.
-- 🥁 I've been playing **drums for 17+ years** — creativity fuels both my code and my music.
-- 📫 Reach me at **hi@nicshlr.dev** or explore my work at **[nicshlr.dev](https://nicshlr.dev)**.
+<a href="https://store.steampowered.com/app/5703080/Lanternhold/"><img src="./assets/lanternhold-steam-header.jpg" width="460" alt="Lanternhold on Steam"></a>
 
----
+A cozy action-defense RPG where you are the town's only tower. Carry your lantern into the dark, guard a singing drill against waves of shadows and forge your own build between dives.  
+<sub>Windows · macOS · Linux&emsp;Java · libGDX&emsp;↗ [Get it on Steam](https://store.steampowered.com/app/5703080/Lanternhold/)</sub>
 
-## 🛠️ Tech Stack
+**02&ensp;TapaNova**  
+Color-matching arcade game with accessibility focus and smooth 60fps gameplay.  
+<sub>Flutter · Dart · Firebase&emsp;↗ [App Store](https://apps.apple.com/de/app/tapanova/id6754094288) · [Google Play](https://play.google.com/store/apps/details?id=com.tapnova.colorgame)</sub>
 
-The core I build with across my projects:
+**03&ensp;Floodix**  
+Minimalist flood-fill puzzle game: capture the whole board in as few moves as possible.  
+<sub>Flutter · Dart&emsp;↗ [App Store](https://apps.apple.com/de/app/floodix/id6761455464)</sub>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+**04&ensp;Mevora**  
+Private symptom diary for mood, sleep, symptoms and medication, with PDF export for doctor visits. All data stays encrypted on the device.  
+<sub>Flutter · Dart · Riverpod · SQLCipher&emsp;↗ [App Store](https://apps.apple.com/de/app/mevora/id6792471107)</sub>
 
----
+**05&ensp;Demo Showcase**  
+Collection of interactive website templates for different industries: SaaS, restaurant, creative portfolio.  
+<sub>Next.js · TypeScript · Tailwind CSS&emsp;↗ [nicshlr.dev/#demos](https://nicshlr.dev/#demos)</sub>
 
-## 💼 Experience
+**06&ensp;Portfolio Website**  
+A performant static Next.js portfolio deployed on Cloudflare Pages.  
+<sub>Next.js · TypeScript · Cloudflare Pages&emsp;↗ [nicshlr.dev](https://nicshlr.dev)</sub>
 
-**Software Developer** · Private Bank, Luxembourg — *Jul 2023 – Present*  
-Secure financial applications in an enterprise environment with Jenkins CI/CD pipelines and strict security standards.
+**07&ensp;CutFlow**  
+Enterprise-grade TypeScript monorepo with advanced tooling, CI/CD pipelines and automated deployments.  
+<sub>TypeScript · Node.js · Docker · GitHub Actions</sub>
 
-**Software Developer** · Luxembourg — *Jul 2021 – Jul 2023*  
-Scalable Angular web apps for international clients; led feature development cycles.
+<br>
 
-**Software Development Trainee** · Healthcare Technology — *Aug 2018 – Jun 2021*  
-Built reliable, user-critical healthcare applications with Angular.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kicker-experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kicker-experience-light.svg">
+  <img src="./assets/kicker-experience-light.svg" width="360" height="24" alt="Where I've worked">
+</picture>
 
----
+## Experience
 
-## 🚀 Featured Projects
+**<sub>JUL 2023 – PRESENT</sub>**  
+**Software Developer** · Private Bank, Luxembourg  
+Building secure financial applications with modern web technologies, in an enterprise environment with Jenkins CI/CD pipelines and strict security standards.
 
-**[TapaNova](https://apps.apple.com/de/app/tapanova/id6754094288)** — color-matching arcade game with an accessibility-first design and smooth 60fps gameplay. `Flutter` · `Dart` · `Firebase`  
-&nbsp;&nbsp;↳ [App Store](https://apps.apple.com/de/app/tapanova/id6754094288) · [Google Play](https://play.google.com/store/apps/details?id=com.tapnova.colorgame)
+**<sub>JUL 2021 – JUL 2023</sub>**  
+**Software Developer** · Luxembourg Tech Company  
+Developed scalable web applications using Angular. Focused on robust solutions for international clients and led feature development cycles.
 
-**[Floodix](https://apps.apple.com/de/app/floodix/id6761455464)** — minimalist flood-fill puzzle game: capture the whole board in as few moves as possible. `Flutter` · `Dart`  
-&nbsp;&nbsp;↳ [App Store](https://apps.apple.com/de/app/floodix/id6761455464)
+**<sub>AUG 2018 – JUN 2021</sub>**  
+**Software Development Trainee** · Healthcare Technology  
+Completed a comprehensive software development training program and built healthcare applications with Angular, gaining deep experience in reliable, user-critical software.
 
-**[nicshlr.dev](https://nicshlr.dev)** — my portfolio: a performant, static Next.js site deployed on Cloudflare Pages. `Next.js` · `TypeScript`
+<br>
 
-**CutFlow** — enterprise-grade TypeScript monorepo with advanced tooling, CI/CD, and automated deployments. `TypeScript` · `Node.js` · `Docker`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kicker-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kicker-stack-light.svg">
+  <img src="./assets/kicker-stack-light.svg" width="360" height="24" alt="What I use">
+</picture>
 
----
+## My Stack
 
-## 🤝 Connect
+`Java` `React` `Flutter` `Dart` `Next.js` `TypeScript` `Node.js` `Tailwind` `SQL`  
+<sub>Plus Angular from earlier roles and Jenkins CI/CD pipelines at work.</sub>
 
-<p align="center">
-  <a href="https://nicshlr.dev">Website</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nico-scholer-61937823a/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/nicshlr">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:hi@nicshlr.dev">Email</a>
-</p>
+<br>
 
-<p align="center"><i>Always open to new opportunities and interesting projects — let's build something great together. ✨</i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kicker-contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kicker-contact-light.svg">
+  <img src="./assets/kicker-contact-light.svg" width="360" height="24" alt="Let's connect">
+</picture>
+
+## Have a project in mind?
+
+I'm always open to new opportunities and interesting projects. Let's build something great together.
+
+<a href="mailto:support@nicshlr.dev"><img src="./assets/contact.svg" width="100%" alt="Get in touch: support@nicshlr.dev"></a>
+
+**[nicshlr.dev](https://nicshlr.dev)**&ensp;·&ensp;[support@nicshlr.dev](mailto:support@nicshlr.dev)&ensp;·&ensp;[LinkedIn](https://www.linkedin.com/in/nico-scholer-61937823a/)&ensp;·&ensp;[Instagram](https://www.instagram.com/nicshlr)

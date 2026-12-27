@@ -20,7 +20,6 @@ const icon = (name, color) =>
 // Lucide-style line glyphs for the projects without an app icon
 const glyph = {
   layout: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
-  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   branch: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="9" r="2"/><path d="M6 7v10M18 11c0 4-6 3-11 6"/>',
   database: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
 }
@@ -104,7 +103,7 @@ const projects = [
   { id: 'mevora', num: '04', name: 'Mevora', kind: 'iOS health app', logo: { img: 'mevora.png' }, glow: 'rgba(160,200,170,.14)',
     desc: 'Private symptom diary for mood, sleep, symptoms and medication, with PDF export for doctor visits. All data stays encrypted on the device.',
     tags: ['Flutter', 'Riverpod', 'SQLCipher'], cta: 'App Store' },
-  { id: 'website', num: '05', name: 'nicshlr.dev', kind: 'My developer website', logo: { line: 'globe', color: '#a78bfa' }, glow: 'rgba(124,58,237,.16)',
+  { id: 'website', num: '05', name: 'nicshlr.dev', kind: 'My developer website', logo: { img: 'nicshlr.png' }, glow: 'rgba(124,58,237,.16)',
     desc: 'My home base as a developer: projects, live demos, app privacy pages and contact. A fast static Next.js site on Cloudflare Pages.',
     tags: ['Next.js', 'TypeScript', 'Cloudflare'], cta: 'Visit site' },
   { id: 'demos', num: '06', name: 'Demo Showcase', kind: 'Website templates', logo: { line: 'layout', color: '#64ffda' }, glow: 'rgba(100,255,218,.12)',

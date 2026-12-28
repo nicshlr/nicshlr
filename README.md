@@ -2,7 +2,7 @@
 
 <br>
 
-I'm **Nico Scholer**, a Software Developer at a **private bank in Luxembourg**, where I build secure, regulation-compliant financial applications with React, Next.js and Flutter. My journey began in **healthcare technology**, where I learned the importance of building reliable, user-centric applications. Outside of work I ship my own apps and games with an accessibility-first approach. Based in Germany, and behind the drums for 17+ years.
+I'm **Nico Scholer**, a Software Developer at a **private bank in Luxembourg**, where I build secure, regulation-compliant financial applications with React, Next.js and Java. My journey began in **healthcare technology**, where I learned the importance of building reliable, user-centric applications. Outside of work I ship my own apps and games with an accessibility-first approach. Based in Germany, and behind the drums for 17+ years.
 
 <br>
 
